@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-nav">
+    <span>Employee Booking System</span>
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<h2 class="page-title">Employees</h2>
+
+<div id="empList" class="employee-container"></div>
+
+<!-- Booking Popup -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3 id="empName"></h3>
+
+        <label>Date</label>
+        <input type="date" id="bDate">
+
+        <label>Time</label>
+        <input type="time" id="bTime">
+
+        <label>Message</label>
+        <textarea id="bMsg"></textarea>
+
+        <button onclick="saveBooking()">Confirm</button>
+        <button class="close" onclick="closePopup()">Cancel</button>
+    </div>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/employees.js"></script>
+
+</body>
+</html>

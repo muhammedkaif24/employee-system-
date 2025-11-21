@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bookings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-nav">
+    <span>Booking Dashboard</span>
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<h2 class="page-title">All Bookings</h2>
+
+<div class="filters">
+    <input id="filterName" type="text" placeholder="Employee name">
+    <input id="filterDate" type="date">
+    <button onclick="loadBookings()">Search</button>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Employee</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Message</th>
+        </tr>
+    </thead>
+    <tbody id="bookingTable"></tbody>
+</table>
+
+<script src="js/storage.js"></script>
+<script src="js/bookings.js"></script>
+
+</body>
+</html>
